@@ -1,5 +1,7 @@
 # Netos
 
+Este é um projeto de uma startup desenvolvido durante um hackathon em 2024 no Recife (Ibura).
+
 This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 20.2.0.
 
 ## Development server
