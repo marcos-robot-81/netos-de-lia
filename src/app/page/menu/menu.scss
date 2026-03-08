@@ -35,3 +35,19 @@
     }
   }
 }
+
+@media (max-width: 1000px) {
+  .navbar {
+    flex-direction: column;
+    height: auto;
+    padding: 1rem;
+
+    .menu-items {
+      flex-direction: column;
+      gap: 15px;
+      margin-top: 15px;
+      width: 100%;
+      text-align: center;
+    }
+  }
+}

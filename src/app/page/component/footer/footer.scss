@@ -18,3 +18,16 @@ footer {
     }
   }
 }
+
+@media (max-width: 1000px) {
+  footer {
+    flex-direction: column;
+    text-align: center;
+    gap: 20px;
+
+    ul {
+      flex-direction: column;
+      gap: 10px;
+    }
+  }
+}
