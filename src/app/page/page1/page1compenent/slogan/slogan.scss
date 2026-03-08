@@ -1,3 +1,5 @@
+@use "sass:color";
+
 // Variáveis de cor (sugestão)
 $primary-color: #4A90E2; // Azul
 $secondary-color: #50E3C2; // Verde água
@@ -40,7 +42,7 @@ $white: #ffffff;
         font-size: 1.2rem;
         line-height: 1.6;
         margin-bottom: 2rem;
-        color: lighten($text-color, 20%);
+        color: color.adjust($text-color, $lightness: 20%);
       }
 
       button {
@@ -55,7 +57,7 @@ $white: #ffffff;
         font-weight: 600;
 
         &:hover {
-          background-color: darken($primary-color, 10%);
+          background-color: color.adjust($primary-color, $lightness: -10%);
         }
       }
     }
@@ -63,6 +65,13 @@ $white: #ffffff;
     .image-content {
       flex: 1;
       min-width: 300px;
+      display: flex;
+      justify-content: center;
+
+      img {
+        max-width: 100%;
+        height: auto;
+      }
     }
   }
 }
@@ -111,12 +120,14 @@ $white: #ffffff;
   .project-images {
     display: flex;
     justify-content: center;
+    align-items: center;
     gap: 2rem;
     margin-bottom: 2rem;
+    flex-wrap: wrap;
 
     img {
-      max-height: 80px;
-      width: auto;
+      max-width: 100%;
+      height: auto;
     }
   }
 
@@ -162,10 +173,32 @@ $white: #ffffff;
       li {
         margin-bottom: 0.5rem;
         line-height: 1.4;
-        color: lighten($text-color, 10%);
+        color: color.adjust($text-color, $lightness: 10%);
       }
     }
   }
+
+  // Imagem grande solta na seção p3 (m3.png)
+  > img {
+    max-width: 100%;
+    height: auto;
+    margin: 2rem 0;
+  }
+}
+
+#voluntarios h3 {
+  text-align: left;
+  margin-left: 40px;
+}
+#voluntarios p{
+  text-align: left;
+}
+#apoiador h3 {
+  text-align: left;
+  margin-left: 40px;
+}
+#apoiador p{
+  text-align: left;
 }
 
 // Estilos gerais para as seções finais
@@ -177,5 +210,42 @@ $white: #ffffff;
     font-size: 2rem;
     color: $primary-color;
     margin-bottom: 1.5rem;
+  }
+
+  // Estilos para os formulários
+  .volunteer-form, .supporter-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    max-width: 400px;
+    margin: 0 auto 2rem auto;
+
+    input {
+      padding: 12px;
+      border: 1px solid #ddd;
+      border-radius: 5px;
+      font-size: 1rem;
+    }
+
+    button {
+      padding: 12px;
+      background-color: $primary-color;
+      color: $white;
+      border: none;
+      border-radius: 5px;
+      font-size: 1rem;
+      font-weight: bold;
+      cursor: pointer;
+      transition: background-color 0.3s;
+
+      &:hover {
+        background-color: color.adjust($primary-color, $lightness: -10%);
+      }
+    }
+  }
+
+  img {
+    max-width: 100%;
+    height: auto;
   }
 }

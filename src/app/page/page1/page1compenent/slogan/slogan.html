@@ -6,7 +6,7 @@
         <button>Encontre um projeto perto de você</button>
     </div>
     <div class="image-content" style="width: 50%; display: flex; flex-direction: column; align-items: center;">
-        <!-- Área para colocar as 3 imagens uma por cima da outra -->
+      <img src='/assets/images/slogan/m1.png' alt="1" width="600px" height="700px" style="margin-bottom: 20px;">
     </div>
   </div>
 </section>
@@ -20,9 +20,10 @@
   <h3> Nosso projeto </h3>
   <p> Temos uma missão simples e transformadora: oferecer inclusão digital para pessoas com mais de 50 anos através de um curso introdutório focado no uso básico de smartphones. Com aulas teóricas e práticas, cada módulo terá uma breve explicação, seguida de exercícios práticos.</p>
 
-  <div class="project-images">
-    <img src="#" alt="logo">
-    <img src="#" alt="imagem2">
+  <div class="project-images" style="display: flex; flex-direction: column; align-items: center;">
+    <img src="/assets/images/logo.png" alt="logo" width="60px" height="60px">
+
+    <img src="/assets/images/slogan/m2.png" alt="2 idosos" width="600px" height="700px">
   </div>
 
   <h4> O que vamos ensinar</h4>
@@ -93,7 +94,7 @@
     </div>
   </div>
 
-  <img src="#" alt="imagem3"/>
+  <img src="/assets/images/slogan/m3.png" alt="imagem3" height="auto" width="100%"/>
 
   <div id="onde-estamos">
     <h3> Onde estamos</h3>
@@ -108,34 +109,50 @@
     </div>
   </div>
 
-  <div id="voluntarios">
-    <div>
+  <div id="voluntarios" style="display: flex; justify-content: space-between; align-items: center; gap: 20px;">
+    <div style="width: 50%;">
     <h3> Seja um Neto de Lia</h3>
       <p> Como nosso voluntário, você estará ajudando pessoas acima de 50 anos a trabalhar e utilizar o celular. Muitos idosos ainda não sabem como usar essa ferramenta, e sua missão é promover a inclusão digital, auxiliando-os a conquistar sua autonomia digital.</p>
     </div>
-    <div class="volunteer-form">
-      <form>
-        <input type="text" placeholder="Nome Completo" required>
-        <input type="email" placeholder="E-mail" required>
-        <input type="tel" placeholder="Telefone" required>
-        <button type="submit">Quero ser voluntário</button>
+    <div class="volunteer-form" style="width: 50%;">
+      <form style="display: flex; flex-direction: column; align-items: center;">
+        <div style="display: flex; gap: 10px; width: 100%;">
+          <input type="text" placeholder="Nome" required style="flex: 1; box-sizing: border-box;">
+          <input type="text" placeholder="Sobrenome" required style="flex: 1; box-sizing: border-box;">
+        </div>
+        <div style="display: flex; gap: 10px; margin-top: 10px; width: 100%;">
+          <input type="email" placeholder="E-mail" required style="flex: 1; box-sizing: border-box;">
+          <input type="tel" placeholder="Telefone" required style="flex: 1; box-sizing: border-box;">
+        </div>
+        <textarea placeholder="Motivação" required style=" margin-left: 76px ; width: 118%; margin-top: 10px; height: 100px; box-sizing: border-box;"></textarea>
+
+        <button type="submit" style="margin-top: 10px; margin-left: 76px ; width: 118%; box-sizing: border-box;">Quero ser voluntário</button>
       </form>
     </div>
   </div>
 
-  <div id="apoiador">
-    <h3> Seja um apoiador do nosso projeto </h3>
-    <p> Para continuar transformando vidas, precisamos do seu apoio. Seja por meio de doações, parcerias , você pode nos ajudar a expandir o projeto e levar o conhecimento tecnológico a quem mais precisa. </p>
-    <p> Junte-se a nós nessa missão! </p>
+  <div id="apoiador" style="display: flex; justify-content: space-between; align-items: center; gap: 20px;">
+    <div style="width: 50%;">
+      <h3> Seja um apoiador do nosso projeto </h3>
+      <p> Para continuar transformando vidas, precisamos do seu apoio. Seja por meio de doações, parcerias , você pode nos ajudar a expandir o projeto e levar o conhecimento tecnológico a quem mais precisa. </p>
+      <p> Junte-se a nós nessa missão! </p>
 
-    <form class="supporter-form">
-      <input type="text" placeholder="Nome" required>
-      <input type="email" placeholder="E-mail" required>
-      <button type="submit">Quero apoiar</button>
-    </form>
+      <form class="supporter-form" style="display: flex; flex-direction: column; align-items: center; width: 100%;">
+        <input type="text" placeholder="Nome" required style="width: 100%; box-sizing: border-box; margin-bottom: 10px;">
+        <input type="email" placeholder="E-mail" required style="width: 100%; box-sizing: border-box; margin-bottom: 10px;">
+        <button type="submit" style="width: 100%; box-sizing: border-box;">Quero apoiar</button>
+      </form>
 
-    <img src="#" alt="imagem4"/>
+    </div>
+
+    <div style="width: 50%; display: flex; flex-direction: column; align-items: center;">
+
+
+      <img src="/assets/images/slogan/m4.png" alt="imagem4" height="600px" width="600px" />
+    </div>
  </div>
 
 
 </section>
+
+
