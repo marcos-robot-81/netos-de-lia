@@ -1,0 +1,181 @@
+// Variáveis de cor (sugestão)
+$primary-color: #4A90E2; // Azul
+$secondary-color: #50E3C2; // Verde água
+$text-color: #333;
+$bg-light: #f9f9f9;
+$white: #ffffff;
+
+:host {
+  display: block;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: $text-color;
+}
+
+// Seção Hero (P1)
+.p1 {
+  background-color: $bg-light;
+
+  .hero-section {
+    // Reforçando o layout flexível
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 4rem 2rem;
+    flex-wrap: wrap; // Permite quebra de linha em telas menores
+    gap: 2rem;
+
+    .text-content {
+      flex: 1;
+      min-width: 300px;
+
+      h1 {
+        font-size: 2.5rem;
+        font-weight: bold;
+        color: $primary-color;
+        margin-bottom: 1.5rem;
+        line-height: 1.2;
+      }
+
+      p {
+        font-size: 1.2rem;
+        line-height: 1.6;
+        margin-bottom: 2rem;
+        color: lighten($text-color, 20%);
+      }
+
+      button {
+        background-color: $primary-color;
+        color: $white;
+        border: none;
+        padding: 12px 24px;
+        font-size: 1rem;
+        border-radius: 30px;
+        cursor: pointer;
+        transition: background-color 0.3s;
+        font-weight: 600;
+
+        &:hover {
+          background-color: darken($primary-color, 10%);
+        }
+      }
+    }
+
+    .image-content {
+      flex: 1;
+      min-width: 300px;
+    }
+  }
+}
+
+// Seção O Problema (P2)
+.p2 {
+  padding: 4rem 2rem;
+  text-align: center;
+  background-color: $white;
+
+  h2 {
+    font-size: 2rem;
+    color: $primary-color;
+    margin-bottom: 1.5rem;
+  }
+
+  p {
+    max-width: 800px;
+    margin: 0 auto;
+    font-size: 1.1rem;
+    line-height: 1.6;
+  }
+}
+
+// Seção Nosso Projeto (P3)
+.p3 {
+  padding: 4rem 2rem;
+  background-color: $bg-light;
+
+  h3, h4 {
+    text-align: center;
+    color: $primary-color;
+    margin-bottom: 1.5rem;
+  }
+
+  h3 { font-size: 2rem; }
+  h4 { font-size: 1.5rem; margin-top: 3rem; }
+
+  p {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto 2rem auto;
+    line-height: 1.6;
+  }
+
+  .project-images {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    margin-bottom: 2rem;
+
+    img {
+      max-height: 80px;
+      width: auto;
+    }
+  }
+
+  .cards-container {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+
+  .cards-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    justify-content: center;
+  }
+
+  .card {
+    background: $white;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    flex: 1;
+    min-width: 280px;
+    transition: transform 0.3s;
+    border: 1px solid #eee;
+
+    &:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    }
+
+    h5 {
+      font-size: 1.25rem;
+      color: $primary-color;
+      margin-bottom: 1rem;
+      font-weight: bold;
+    }
+
+    ul {
+      padding-left: 1.2rem;
+      li {
+        margin-bottom: 0.5rem;
+        line-height: 1.4;
+        color: lighten($text-color, 10%);
+      }
+    }
+  }
+}
+
+// Estilos gerais para as seções finais
+#onde-estamos, #voluntarios, #apoiador {
+  padding: 4rem 2rem;
+  text-align: center;
+
+  h3 {
+    font-size: 2rem;
+    color: $primary-color;
+    margin-bottom: 1.5rem;
+  }
+}
